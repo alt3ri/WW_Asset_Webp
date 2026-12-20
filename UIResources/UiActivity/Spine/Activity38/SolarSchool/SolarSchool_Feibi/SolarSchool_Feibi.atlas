@@ -1,87 +1,90 @@
 SolarSchool_Feibi.webp
 	size: 4096, 4096
 	filter: Linear, Linear
-	scale: 0.7
+	scale: 0.9
 K_害羞
-	bounds: 2, 2490, 380, 190
+	bounds: 2603, 1722, 489, 245
 K_开心
-	bounds: 2, 2682, 385, 191
+	bounds: 2070, 15, 495, 246
 K_流汗
-	bounds: 1042, 3531, 938, 323
+	bounds: 2, 2659, 1206, 416
+	rotate: 90
 K_生气
-	bounds: 2, 2875, 386, 193
+	bounds: 1331, 3130, 496, 248
 K_难过
-	bounds: 2, 2296, 372, 192
+	bounds: 2603, 1969, 478, 247
 eye_眉毛
-	bounds: 2, 354, 307, 49
-	offsets: 23, 36, 350, 105
+	bounds: 2, 2594, 395, 63
+	offsets: 29, 46, 450, 135
 eye_眼珠
-	bounds: 418, 3542, 228, 76
-	offsets: 20, 20, 269, 115
+	bounds: 420, 3514, 293, 97
+	offsets: 26, 26, 346, 148
 eye_眼白
-	bounds: 2, 501, 278, 65
-	offsets: 19, 20, 317, 105
+	bounds: 420, 3270, 357, 84
+	offsets: 25, 25, 408, 135
 eye_眼皮
-	bounds: 2, 473, 287, 64
-	offsets: 19, 20, 326, 106
+	bounds: 1333, 3046, 368, 82
+	offsets: 25, 26, 419, 136
 eye_眼睑
-	bounds: 2, 429, 295, 62
-	offsets: 19, 16, 333, 97
+	bounds: 1356, 2989, 379, 79
+	offsets: 24, 21, 428, 125
 eye_眼线
-	bounds: 418, 3408, 256, 37
-	offsets: 20, 20, 296, 76
+	bounds: 544, 3817, 329, 48
+	offsets: 26, 25, 381, 98
 eye_睫毛
-	bounds: 2, 365, 316, 56
-	offsets: 25, 19, 365, 97
+	bounds: 1360, 2956, 406, 71
+	offsets: 32, 25, 469, 125
 eye_睫毛尖尖_01
-	bounds: 487, 3650, 18, 15
-	offsets: 19, 20, 57, 55
+	bounds: 514, 3577, 23, 20
+	offsets: 24, 25, 73, 70
 eye_睫毛尖尖_02
-	bounds: 487, 3663, 21, 13
-	offsets: 19, 20, 60, 52
+	bounds: 491, 3579, 28, 17
+	offsets: 24, 25, 77, 67
 eye_睫毛尖尖_03
-	bounds: 469, 3610, 33, 11
-	offsets: 21, 19, 74, 53
+	bounds: 474, 3538, 41, 14
+	offsets: 28, 25, 95, 68
 eye_睫毛尖尖_04
-	bounds: 418, 3538, 15, 17
-	offsets: 20, 20, 55, 56
+	bounds: 523, 3333, 19, 21
+	offsets: 25, 26, 70, 72
 eye_睫毛尖尖_05
-	bounds: 487, 3636, 19, 13
-	offsets: 20, 20, 58, 53
+	bounds: 504, 3542, 24, 17
+	offsets: 26, 26, 75, 68
 eye_睫毛尖尖_06
-	bounds: 473, 3597, 28, 12
-	offsets: 21, 20, 69, 52
+	bounds: 483, 3597, 35, 14
+	offsets: 27, 26, 89, 67
 eye_高亮
-	bounds: 418, 3535, 189, 33
-	offsets: 69, 70, 327, 172
+	bounds: 544, 3812, 242, 42
+	offsets: 89, 90, 420, 221
 zui_害羞嘴
-	bounds: 487, 3748, 91, 60
+	bounds: 541, 3709, 117, 77
 zui_张嘴or微笑
-	bounds: 487, 3873, 95, 60
+	bounds: 420, 3788, 122, 77
 zui_张大嘴or开心
-	bounds: 390, 2927, 101, 67
+	bounds: 420, 3451, 130, 86
 zui_正常嘴
-	bounds: 384, 2534, 148, 146
+	bounds: 420, 2699, 190, 188
 zui_流汗嘴
-	bounds: 487, 3935, 95, 62
+	bounds: 420, 3613, 122, 80
 zui_生气嘴
-	bounds: 389, 2707, 113, 166
+	bounds: 420, 2889, 145, 213
 zui_超开心嘴
-	bounds: 390, 2996, 104, 72
+	bounds: 420, 3356, 134, 93
 zui_难过嘴
-	bounds: 487, 3810, 92, 61
+	bounds: 420, 3708, 119, 78
 动作1
-	bounds: 989, 2311, 1134, 1222
+	bounds: 1761, 149, 1458, 1571
+	rotate: 180
 动作2
-	bounds: 1264, 127, 847, 1198
-	offsets: 29, 3, 1028, 1201
+	bounds: 1830, 2324, 1089, 1541
+	offsets: 37, 3, 1321, 1544
 动作3
-	bounds: 2, 2, 1607, 3995
+	bounds: 2, 2, 2066, 3863
+	offsets: 0, 1273, 2066, 5136
 发1
-	bounds: 2, 3620, 483, 377
+	bounds: 1350, 3380, 621, 485
 发影子
-	bounds: 2, 3285, 414, 333
+	bounds: 2069, 1896, 532, 428
 害羞脸红
-	bounds: 2, 3070, 420, 213
+	bounds: 1973, 3591, 540, 274
 惊吓汗滴
-	bounds: 487, 3678, 52, 68
+	bounds: 544, 3620, 67, 87

@@ -1,0 +1,381 @@
+Dice_Male.webp
+size:4096,4096
+filter:Linear,Linear
+scale:0.83
+B.BG 1
+bounds:197,396,319,483
+offsets:1,7,414,490
+rotate:90
+B.BG 2
+bounds:235,1132,1164,626
+offsets:37,5,1203,633
+B.EFF
+bounds:2,717,1083,415
+offsets:86,51,1239,481
+B.图层 42
+bounds:214,2923,2501,1089
+B.草 ←
+bounds:2,2473,696,448
+B.草 →
+bounds:3315,1271,687,400
+B.轮盘
+bounds:2952,2938,314,636
+offsets:11,4,330,645
+B.鱼群 1
+bounds:1984,2,777,453
+B.鱼群 2
+bounds:1833,2026,887,276
+B.鲸鱼
+bounds:2,1044,661,269
+offsets:13,8,686,291
+rotate:90
+B.鲸鱼 1
+bounds:3805,2056,253,257
+offsets:16,17,285,289
+B.鲸鱼 2
+bounds:1398,2018,151,284
+offsets:152,17,315,316
+F.例子实例 1
+bounds:3988,2675,88,93
+offsets:14,13,115,115
+F.例子实例 2
+bounds:4017,3593,77,80
+offsets:14,14,105,108
+F.前草 ←
+bounds:3376,376,645,524
+offsets:0,0,645,525
+F.布 1
+bounds:3558,1905,536,398
+offsets:13,8,554,419
+F.布 2
+bounds:1510,485,798,407
+offsets:11,13,821,437
+F.放射光
+bounds:3254,2075,1937,738
+offsets:150,135,2087,1490
+rotate:90
+F.条 1
+bounds:2,3440,130,572
+offsets:15,14,159,600
+F.条 2
+bounds:56,111,967,604
+offsets:0,0,967,613
+rotate:180
+F.桌
+bounds:1397,893,1137,516
+offsets:14,6,1163,694
+rotate:180
+F.礼花粒子
+bounds:1182,178,2912,1069
+offsets:3,628,3320,1697
+frames/dice_01
+bounds:2507,2846,75,75
+frames/dice_02
+bounds:2507,2846,75,75
+frames/dice_03
+bounds:2507,2846,75,75
+frames/dice_04
+bounds:2507,2846,75,75
+frames/dice_05
+bounds:2507,2846,75,75
+frames/dice_30
+bounds:2507,2846,75,75
+frames/dice_06
+bounds:2430,2846,75,75
+frames/dice_07
+bounds:2353,2846,75,75
+frames/dice_08
+bounds:2276,2846,75,75
+frames/dice_09
+bounds:2199,2846,75,75
+frames/dice_10
+bounds:2122,2846,75,75
+frames/dice_11
+bounds:2045,2846,75,75
+frames/dice_12
+bounds:1968,2846,75,75
+frames/dice_13
+bounds:1716,2846,75,75
+frames/dice_14
+bounds:1639,2846,75,75
+frames/dice_15
+bounds:1562,2846,75,75
+frames/dice_16
+bounds:1485,2846,75,75
+frames/dice_17
+bounds:1408,2846,75,75
+frames/dice_18
+bounds:1331,2846,75,75
+frames/dice_19
+bounds:3989,2872,75,75
+frames/dice_20
+bounds:3990,2949,75,75
+frames/dice_21
+bounds:3990,3026,75,75
+frames/dice_22
+bounds:2,3047,75,75
+frames/dice_23
+bounds:3991,3103,75,75
+frames/dice_24
+bounds:3992,3180,75,75
+frames/dice_25
+bounds:2717,3249,75,75
+frames/dice_26
+bounds:3992,3257,75,75
+frames/dice_27
+bounds:3993,3334,75,75
+frames/dice_28
+bounds:133,3390,75,75
+frames/dice_29
+bounds:3994,3411,75,75
+偶 上半身
+bounds:2,1501,1482,954
+offsets:888,12,2370,1249
+rotate:180
+偶 下半身
+bounds:1760,1647,655,1701
+offsets:1753,14,2423,2133
+rotate:90
+偶 中指
+bounds:3947,3487,147,264
+offsets:16,15,176,293
+偶 后戳 毛
+bounds:2047,2176,192,126
+offsets:15,16,221,158
+偶 后戳 花
+bounds:3988,2753,81,117
+offsets:14,18,110,152
+偶 头
+bounds:1015,411,655,557
+offsets:12,17,680,584
+偶 尾指
+bounds:2984,3564,130,178
+offsets:15,14,160,204
+偶 手 后
+bounds:1526,1321,860,981
+offsets:14,33,882,1024
+rotate:180
+偶 拇指
+bounds:300,2440,222,128
+offsets:13,13,249,159
+偶 服后片
+bounds:87,3467,125,545
+offsets:13,12,154,573
+rotate:180
+偶 红 色子
+bounds:1860,2819,107,102
+offsets:13,13,132,129
+偶 绿 色子
+bounds:3114,3540,97,90
+offsets:16,13,126,117
+偶 链
+bounds:1398,1278,185,269
+offsets:13,14,211,295
+偶 领
+bounds:3169,3864,164,148
+offsets:16,15,194,178
+偶 食中指
+bounds:3920,2155,174,292
+offsets:16,15,205,320
+布 呆毛
+bounds:3680,3910,73,102
+offsets:14,16,110,133
+布 呆毛 2
+bounds:461,2384,142,126
+offsets:16,15,173,157
+布 头
+bounds:3689,3638,356,374
+offsets:13,17,385,405
+布 小毛 1
+bounds:173,3785,39,80
+offsets:13,15,68,110
+布 小毛 2
+bounds:3319,3880,28,50
+offsets:16,15,59,82
+布 小毛 3
+bounds:3536,3821,65,59
+offsets:13,20,93,93
+布 小毛 4
+bounds:3520,3993,42,19
+offsets:15,15,72,48
+布 手 ←
+bounds:3817,1061,277,316
+offsets:16,16,309,902
+布 手 →
+bounds:2737,877,234,342
+offsets:15,16,266,920
+布 框 ←
+bounds:3865,3596,80,54
+offsets:14,15,110,85
+布 框 →
+bounds:3660,3870,39,40
+offsets:15,15,70,71
+布 框框 ←
+bounds:164,4000,35,12
+offsets:16,15,66,42
+布 眉 ←
+bounds:4055,3828,38,92
+offsets:14,16,66,123
+布 眉 →
+bounds:3488,3976,64,36
+offsets:14,13,91,62
+布 眼球 ←
+bounds:3406,3950,63,62
+offsets:16,14,94,90
+布 眼球 →
+bounds:3455,3954,50,58
+offsets:11,14,75,85
+布 眼白 ←
+bounds:3610,3804,86,75
+offsets:13,13,110,102
+布 眼白 →
+bounds:3300,3939,52,58
+offsets:14,15,85,90
+布 红晕
+bounds:161,2798,149,123
+offsets:14,15,175,153
+布 耳 前
+bounds:2767,138,432,473
+offsets:6,10,453,495
+rotate:90
+布 耳 后
+bounds:683,2576,112,345
+offsets:19,15,146,374
+布 耳环 ← 前
+bounds:3782,1658,312,229
+offsets:9,36,331,306
+布 耳环 ← 后
+bounds:2826,3985,64,27
+offsets:15,15,102,56
+布 脚 ↑
+bounds:2717,3256,248,141
+offsets:21,65,611,510
+布 脚 ↓
+bounds:2717,2882,135,157
+offsets:23,16,552,698
+布 身
+bounds:2717,3554,453,458
+offsets:81,13,552,783
+布 高光 ←
+bounds:4066,3807,28,50
+offsets:11,16,53,82
+布 高光 →
+bounds:3174,3974,16,38
+offsets:15,16,47,70
+沙发
+bounds:813,2303,2447,948
+offsets:0,2,2447,950
+rotate:180
+男 中指
+bounds:133,2802,92,120
+offsets:13,15,120,149
+男 前发
+bounds:2,2857,184,203
+offsets:14,16,212,234
+男 发 ←
+bounds:4,1706,202,225
+offsets:11,14,227,270
+男 发 →
+bounds:156,2280,118,238
+offsets:12,11,153,286
+男 后发
+bounds:3272,3812,54,91
+offsets:16,20,85,126
+男 后发 2
+bounds:157,3589,54,142
+offsets:19,16,90,174
+男 后发 毛
+bounds:63,3927,21,54
+offsets:19,14,56,83
+男 呆毛
+bounds:3161,3883,51,30
+offsets:20,16,106,73
+男 大臂
+bounds:2,3058,180,387
+offsets:17,15,210,420
+男 头
+bounds:3068,3628,233,242
+offsets:16,16,263,359
+男 小臂
+bounds:603,2404,165,186
+offsets:14,16,195,217
+男 手
+bounds:22,2282,168,190
+offsets:13,15,196,220
+男 手后
+bounds:2514,555,236,577
+offsets:16,14,264,608
+男 无名指
+bounds:2717,3922,106,90
+offsets:16,17,138,122
+男 框 ←
+bounds:3752,3983,64,29
+offsets:12,15,91,60
+男 框 →
+bounds:2799,3961,61,24
+offsets:15,15,90,60
+男 框下 ←
+bounds:2891,4001,34,11
+offsets:16,15,64,41
+男 框下 →
+bounds:2768,3999,31,13
+offsets:16,16,62,44
+男 独毛
+bounds:3221,3565,70,100
+offsets:15,14,99,131
+男 甲 ←
+bounds:2717,3370,170,235
+offsets:20,15,207,263
+男 甲 ← 后
+bounds:3995,3902,91,110
+offsets:16,15,123,140
+男 甲 ← 带
+bounds:2673,2871,86,97
+offsets:16,35,124,148
+男 甲 →
+bounds:2894,2924,140,268
+offsets:16,14,173,297
+男 甲 → 后
+bounds:2879,3374,108,129
+offsets:15,16,139,162
+男 白 ←
+bounds:2717,3984,49,28
+offsets:15,15,81,58
+男 白 →
+bounds:3131,3984,50,28
+offsets:16,13,82,56
+男 眉 ←
+bounds:2890,3985,61,27
+offsets:16,15,93,57
+男 眉 →
+bounds:47,3941,71,14
+offsets:16,17,103,46
+rotate:90
+男 眼 ←
+bounds:58,3983,30,29
+offsets:16,16,61,61
+男 眼 →
+bounds:3329,3982,29,30
+offsets:15,15,59,61
+男 色子
+bounds:3168,3904,45,43
+offsets:16,15,76,73
+男 角 ←
+bounds:3193,3991,17,21
+offsets:16,16,49,52
+男 角 →
+bounds:3381,3993,20,19
+offsets:15,16,51,51
+男 身
+bounds:2431,875,926,1416
+offsets:67,0,993,1706
+rotate:90
+男 链
+bounds:2404,1482,140,251
+offsets:14,15,169,276
+男 阴影
+bounds:3501,3876,185,136
+offsets:15,15,215,167
+男 食指
+bounds:2,3595,60,128
+offsets:16,15,90,165
